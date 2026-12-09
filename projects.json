@@ -171,5 +171,145 @@
     "sourceUrl": "https://www.busan.go.kr/depart/abcontract/view?schCtrtacctbookmngno=201300115783&schCtrtkindcd=1",
     "amountApproximate": false,
     "amountOriginal": "91,234,000원"
+  },
+  {
+    "year": "2026",
+    "title": "주택 리모델링 분전반 차단기 교체",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "주거시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "리모델링 중인 주택의 노후 차단기를 메인 차단기와 회로별 누전차단기로 교체하고 배선을 정리",
+    "contractDate": "2026.09.07",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review",
+    "photo": {
+      "src": "/assets/reviews/jang-02-panel-after.webp",
+      "alt": "교체를 마친 주택 분전반. 메인 차단기와 회로별 누전차단기 3개가 설치돼 있다."
+    }
+  },
+  {
+    "year": "2026",
+    "title": "에어컨 콘센트 소손 긴급 교체",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "주거시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "까맣게 탄 에어컨 전용 콘센트를 긴급 출동해 새 2구 콘센트로 교체",
+    "contractDate": "2026.09.07",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review",
+    "photo": {
+      "src": "/assets/reviews/choi-02-outlet-after.webp",
+      "alt": "새 2구 콘센트로 교체하고 에어컨 전원을 연결한 모습."
+    }
+  },
+  {
+    "year": "2026",
+    "title": "정전 원인 점검 및 복구",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "주거시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "갑작스러운 정전의 원인을 분전반에서 점검하고 전기 공급을 복구",
+    "contractDate": "2026.08.31",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review",
+    "photo": {
+      "src": "/assets/reviews/hwang-01-panel.webp",
+      "alt": "타일 벽 안에 설치된 분전반. 누전차단기와 회로별 차단기 4개가 보인다."
+    }
+  },
+  {
+    "year": "2026",
+    "title": "천장 매입등 교체",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "주거시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "천장 매입 등기구를 점검하고 새 등으로 교체",
+    "contractDate": "2026.08.30",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review",
+    "photo": {
+      "src": "/assets/reviews/lee-01-ceiling-light.webp",
+      "alt": "천장에 설치된 원형 매입등."
+    }
+  },
+  {
+    "year": "2026",
+    "title": "노후 주택 전기 보수",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "주거시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "오래된 주택의 전기 설비를 점검하고 보수",
+    "contractDate": "2026.08.12",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review"
+  },
+  {
+    "year": "2026",
+    "title": "사무실 콘센트 설치 및 분전함 교체",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "기능을 잃은 누전차단기와 노후 분전함 부품을 교체하고 콘센트를 새로 설치, 에어컨 전원선 정리",
+    "contractDate": "2026.09.11",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review",
+    "photo": {
+      "src": "/assets/reviews/hong-04-panel-after.webp",
+      "alt": "교체를 마친 사무실 분전반 내부. 메인 차단기와 회로별 누전차단기가 새 부품으로 설치돼 있다."
+    }
+  },
+  {
+    "year": "2026",
+    "title": "매장 에어컨 차단기 내림 원인 점검 및 교체",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "새 에어컨 설치 후 차단기가 반복해 내려가는 원인을 점검하고 분전반 차단기를 교체",
+    "contractDate": "2026.09.07",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review",
+    "photo": {
+      "src": "/assets/reviews/kim-02-panel-cover-after.webp",
+      "alt": "덮개를 닫은 매장 분전반. 차단기 아래에 회로 이름이 적혀 있다."
+    }
+  },
+  {
+    "year": "2026",
+    "title": "행사 시설 전기 안전 점검",
+    "client": "개인 고객 · 숨고 의뢰",
+    "category": "기타",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 고객 후기로 확인",
+    "scope": "행사 전 배전반과 기기 연결 상태를 절연저항·전압 측정으로 점검",
+    "contractDate": "2026.09.07",
+    "sourceUrl": "https://soomgo.com/profile/users/344907",
+    "sourceLabel": "숨고 후기 원문 보기 ↗",
+    "sourceNote": "숨고 고객 후기 및 현장 사진 확인",
+    "recordType": "review",
+    "photo": {
+      "src": "/assets/reviews/kim2-01-panel-overview.webp",
+      "alt": "행사 시설의 옥외 분전반 내부. 주 차단기와 분기 차단기, 부스바가 보인다."
+    }
   }
 ]
