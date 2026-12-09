@@ -1,6 +1,6 @@
 import {mkdir, writeFile, readFile} from 'node:fs/promises';
 const root = new URL('./dist/',import.meta.url);
-const company={name:'(주)케이제이에스',en:'KJS Electric',phone:'051-554-3201',mobile:'010-5096-3410',fax:'051-544-3203',email:'info@kjs-elec.kr',address:'부산광역시 동래구 우장춘로 130',suite:'현대빌리지 201호',registration:'제 부산-00540호',kakao:'https://pf.kakao.com/_xorxhss/chat',hours:'평일 09:00–18:00 · 주말 상담·긴급출동 가능',area:'부산 전지역 상담'};
+const company={name:'(주)케이제이에스',en:'KJS Electric',phone:'051-554-3201',mobile:'010-5096-3410',fax:'051-554-3203',email:'info@kjs-elec.kr',address:'부산광역시 동래구 우장춘로 130',suite:'현대빌리지 201호',registration:'제 부산-00540호',kakao:'https://pf.kakao.com/_xorxhss/chat',hours:'평일 09:00–18:00 · 주말 상담·긴급출동 가능',area:'부산 전지역 상담'};
 const paths={arrow:'M3 12h17m-6-6 6 6-6 6',check:'m4 12 5 5L21 5',chat:'M20 11a8 8 0 0 1-8 8H7l-5 3 2-6a8 8 0 1 1 16-5Z'};
 const referenceIcons=JSON.parse(await readFile(new URL('./reference-icons.json',import.meta.url),'utf8'));
 const icon=(name,cls='')=>{
