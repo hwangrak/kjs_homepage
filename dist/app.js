@@ -34,6 +34,7 @@ form.addEventListener('submit',async e=>{
   const response=await fetch(INQUIRY_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:d.get('name'),phone:d.get('phone'),email:d.get('email')||'',type:d.get('type'),message:d.get('message'),page:location.pathname})});
   if(!response.ok)throw new Error('접수 실패: '+response.status);
   form.reset();
+  if(typeof gtag==='function')gtag('event','inquiry_submit',{page_path:location.pathname});
   status.textContent='문의가 접수되었습니다. 평일 09:00–18:00 상담시간에 순서대로 연락드리겠습니다.';
  }catch{
   openMailApp(c,'접수 중 문제가 생겼습니다. 메일 앱에서 전송을 완료해 주시거나 010-5096-3410으로 전화 주세요.');
@@ -60,3 +61,12 @@ for(const quote of document.querySelectorAll('.review-quote')){
  });
  quote.after(toggle);
 }
+
+// 전화·카카오톡 상담 버튼 클릭을 Google 태그 이벤트로 기록합니다(광고 전환 측정용).
+document.addEventListener('click',e=>{
+ const link=e.target.closest('a[href]');
+ if(!link||typeof gtag!=='function')return;
+ const href=link.getAttribute('href');
+ if(href.startsWith('tel:'))gtag('event','phone_click',{link_url:href,page_path:location.pathname});
+ else if(href.includes('pf.kakao.com'))gtag('event','kakao_click',{page_path:location.pathname});
+});
