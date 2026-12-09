@@ -56,7 +56,8 @@ function customerReviews(limit){
   const place=[r.region,r.buildingType].filter(Boolean).map(escapeHtml).join(' · ');
   const origin=[r.source&&escapeHtml(r.source)+' 후기',r.date&&escapeHtml(r.date)].filter(Boolean).join(' · ');
   const shot=(o,tag)=>`<figure><img src="${o.src}" alt="${escapeHtml(o.alt)}" loading="lazy" decoding="async" width="1200" height="900"><figcaption>${escapeHtml(o.caption||tag)}</figcaption></figure>`;
-  const photos=Array.isArray(r.photos)&&r.photos.length?`<div class="review-photos">${r.photos.map(pair=>`<div class="review-pair"><p class="review-pair-label">${escapeHtml(pair.label)}</p><div class="review-pair-shots">${shot(pair.before,'시공 전')}${shot(pair.after,'시공 후')}</div></div>`).join('')}<p class="review-photos-note">고객이 직접 촬영해 숨고 후기에 올린 사진입니다. 게재 동의를 받았습니다.</p></div>`:'';
+  const pairs=Array.isArray(r.photos)?r.photos:[];const gallery=Array.isArray(r.gallery)?r.gallery:[];
+  const photos=pairs.length||gallery.length?`<div class="review-photos">${pairs.map(pair=>`<div class="review-pair"><p class="review-pair-label">${escapeHtml(pair.label)}</p><div class="review-pair-shots">${shot(pair.before,'시공 전')}${shot(pair.after,'시공 후')}</div></div>`).join('')}${gallery.length?`<div class="review-pair"><div class="review-pair-shots">${gallery.map(o=>shot(o,'현장 사진')).join('')}</div></div>`:''}<p class="review-photos-note">고객이 직접 촬영해 숨고 후기에 올린 사진입니다. 게재 동의를 받았습니다.</p></div>`:'';
   return `<article class="review-card${photos?' has-photos':''}">${stars(r.rating||5)}<blockquote class="review-quote">${escapeHtml(r.quote).replaceAll('\n','<br>')}</blockquote>${photos}<p>${place?place+'<br>':''}<strong>${escapeHtml(r.work||'')}</strong>${origin?`<br><small>${origin}</small>`:''}</p></article>`;
  }).join('')}</div>${more?`<div class="center"><a class="button outline" href="/contact/#reviews">후기 ${all.length}건 전체 보기 ${arrow()}</a></div>`:''}</section>`;
 }
