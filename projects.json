@@ -311,5 +311,39 @@
       "src": "/assets/reviews/kim2-01-panel-overview.webp",
       "alt": "행사 시설의 옥외 분전반 내부. 주 차단기와 분기 차단기, 부스바가 보인다."
     }
+  },
+  {
+    "year": "2026",
+    "title": "해운대 센텀 아파트 다운라이트·스위치 교체",
+    "client": "개인 고객",
+    "category": "주거시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 현장 사진으로 확인",
+    "scope": "아파트 거실·주방 천장 다운라이트와 실내 벽 스위치를 교체",
+    "contractDate": "2026.12",
+    "sourceNote": "현장 사진 확인",
+    "recordType": "site",
+    "photo": {
+      "src": "/assets/reviews/centum-01-living-downlights.webp",
+      "alt": "아파트 거실 천장에 두 개씩 짝지어 설치된 다운라이트가 켜져 있는 모습.",
+      "caption": "현장 사진"
+    }
+  },
+  {
+    "year": "2026",
+    "title": "부곡동 상가 계량기 증설·구좌분할 공사",
+    "client": "상가 점포 · 개인 고객",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 현장 사진으로 확인",
+    "scope": "두 점포가 함께 쓰던 전기를 점포별로 나누기 위해 한전 전기사용신청(증설·구좌분할)을 진행하고 계량기를 추가 설치, 분할 점포에 분전반(3kW)을 새로 설치한 뒤 한국전기안전공사 사용전점검까지 완료",
+    "contractDate": "2026.12.03",
+    "sourceNote": "현장 사진 및 사용전점검 확인증 확인",
+    "recordType": "site",
+    "photo": {
+      "src": "/assets/reviews/bugok-01-panel-after.webp",
+      "alt": "새로 설치한 분전반. 주 차단기와 전열·전등·에어컨 회로별 누전차단기 4개가 있고, 사용전점검 확인증이 붙어 있다.",
+      "caption": "현장 사진"
+    }
   }
 ]
