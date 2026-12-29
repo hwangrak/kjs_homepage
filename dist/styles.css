@@ -495,3 +495,6 @@ body:has(.menu-toggle[aria-expanded="true"]) .contact-dock {
 .review-pair-shots img{display:block;width:100%;height:150px;object-fit:cover;border-radius:6px;background:#eee}
 .review-pair-shots figcaption{margin-top:5px;color:var(--muted);font-size:12px;text-align:center}
 .review-photos-note{margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.7}
+
+.modal-photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.modal-photo-grid img{display:block;width:100%;height:110px;object-fit:cover;background:#eee}

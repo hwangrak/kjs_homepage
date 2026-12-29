@@ -12,7 +12,26 @@
     "amountApproximate": false,
     "amountOriginal": "30,870,000원",
     "contractDate": "2026.10.08",
-    "contractPeriod": "2026.10.12 ~ 2026.10.23"
+    "contractPeriod": "2026.10.12 ~ 2026.10.23",
+    "photo": {
+      "src": "/assets/reviews/ex-01-office-canopy-lights.webp",
+      "alt": "영업소 고객안내실 앞 천장에 새로 교체한 LED 매입등이 켜져 있는 모습.",
+      "caption": "현장 사진 · LED 조명 교체"
+    },
+    "gallery": [
+      {
+        "src": "/assets/reviews/ex-02-entrance-led.webp",
+        "alt": "영업소 출입구 천장에 설치한 LED 매입등."
+      },
+      {
+        "src": "/assets/reviews/ex-03-corridor-led.webp",
+        "alt": "영업소 복도 천장에 설치한 LED 매입등."
+      },
+      {
+        "src": "/assets/reviews/ex-04-canopy-led.webp",
+        "alt": "영업소 외부 캐노피 천장에 설치한 LED 매입등 두 개."
+      }
+    ]
   },
   {
     "year": "2026",
