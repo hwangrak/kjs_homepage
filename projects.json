@@ -12,7 +12,7 @@
     "amountApproximate": false,
     "amountOriginal": "30,870,000원",
     "contractDate": "2026.10.08",
-    "contractPeriod": "2026.10.12 ~ 2026.10.23",
+    "contractPeriod": "2026.10.12 ~ 2026.10.30",
     "photo": {
       "src": "/assets/reviews/ex-01-office-canopy-lights.webp",
       "alt": "영업소 고객안내실 앞 천장에 새로 교체한 LED 매입등이 켜져 있는 모습.",
@@ -31,33 +31,55 @@
         "src": "/assets/reviews/ex-04-canopy-led.webp",
         "alt": "영업소 외부 캐노피 천장에 설치한 LED 매입등 두 개."
       }
-    ]
+    ],
+    "period": "2026.10.12 ~ 2026.10.30"
   },
   {
     "year": "2026",
     "title": "(긴급)학교행정지원본부 환경개선 전기공사",
     "client": "부산광역시교육청",
     "category": "공공시설",
-    "amount": "약 190,000,000원",
-    "amountBasis": "기존 공개 실적 · 약식 금액",
-    "scope": "(긴급)학교행정지원본부 환경개선 전기공사",
-    "sourceUrl": "https://www.kjs-elec.kr/",
-    "amountKrw": 190000000,
-    "amountApproximate": true,
-    "amountOriginal": "약 1.9억 원"
+    "amount": "194,831,860원",
+    "amountBasis": "계약금액 · 부가세 포함",
+    "scope": "학교행정지원본부 환경개선에 따른 층별 간선·전등 회로 배선, 매입 배관·박스 설치, 멀티덕트 설치, 화장실 등기구 설치",
+    "amountKrw": 194831860,
+    "amountApproximate": false,
+    "amountOriginal": "194,831,860원",
+    "period": "2026.07.13 ~ 2026.11.19",
+    "contractPeriod": "2026.07.13 ~ 2026.11.19",
+    "contractDate": "2026.07.13",
+    "sourceNote": "원본 계약서 및 준공서류 확인",
+    "photo": {
+      "src": "/assets/reviews/site-school-01-multiduct.webp",
+      "alt": "창가 벽면 하단에 멀티덕트를 설치하고 있는 실내 모습.",
+      "caption": "현장 사진 · 멀티덕트·간선·등기구 설치"
+    },
+    "gallery": [
+      {
+        "src": "/assets/reviews/site-school-02-feeder.webp",
+        "alt": "콘크리트 천장에 행거로 고정해 포설한 간선 케이블."
+      },
+      {
+        "src": "/assets/reviews/site-school-03-restroom-light.webp",
+        "alt": "화장실 천장에 설치한 원형 매입 등기구."
+      }
+    ]
   },
   {
     "year": "2026",
     "title": "보림초등학교 등 2교(하남중) 수배전반교체 및 기타 전기공사",
     "client": "부산광역시교육청 부산광역시서부교육지원청",
     "category": "공공시설",
-    "amount": "약 80,000,000원",
-    "amountBasis": "기존 공개 실적 · 약식 금액",
+    "amount": "78,715,370원",
+    "amountBasis": "계약금액 · 부가세 포함",
     "scope": "보림초등학교 등 2교(하남중) 수배전반교체 및 기타 전기공사",
-    "sourceUrl": "https://www.kjs-elec.kr/",
-    "amountKrw": 80000000,
-    "amountApproximate": true,
-    "amountOriginal": "약 0.8억 원"
+    "amountKrw": 78715370,
+    "amountApproximate": false,
+    "amountOriginal": "78,715,370원",
+    "contractDate": "2026.09.08",
+    "period": "2026.09.10 ~ 2026.12.31",
+    "contractPeriod": "2026.09.10 ~ 2026.12.31",
+    "sourceNote": "원본 계약서 확인"
   },
   {
     "year": "2024",
@@ -338,7 +360,7 @@
     "category": "주거시설",
     "amountText": "비공개",
     "amountBasis": "소규모 공사 · 현장 사진으로 확인",
-    "scope": "아파트 거실·주방 천장 다운라이트와 실내 벽 스위치를 교체",
+    "scope": "아파트 거실·주방 등 천장 다운라이트 32개와 벽 스위치 3개를 교체",
     "contractDate": "2026.12",
     "sourceNote": "현장 사진 확인",
     "recordType": "site",
@@ -346,7 +368,17 @@
       "src": "/assets/reviews/centum-01-living-downlights.webp",
       "alt": "아파트 거실 천장에 두 개씩 짝지어 설치된 다운라이트가 켜져 있는 모습.",
       "caption": "현장 사진"
-    }
+    },
+    "gallery": [
+      {
+        "src": "/assets/reviews/site-centum-02-kitchen-downlights.webp",
+        "alt": "주방 천장에 두 개씩 짝지어 설치된 다운라이트."
+      },
+      {
+        "src": "/assets/reviews/site-centum-03-switch.webp",
+        "alt": "새로 교체한 3구 벽 스위치."
+      }
+    ]
   },
   {
     "year": "2026",
@@ -364,5 +396,176 @@
       "alt": "새로 설치한 분전반. 주 차단기와 전열·전등·에어컨 회로별 누전차단기 4개가 있고, 사용전점검 확인증이 붙어 있다.",
       "caption": "현장 사진"
     }
+  },
+  {
+    "year": "2026",
+    "title": "2026년 가로등 보수공사(단가계약)",
+    "client": "부산광역시 동래구",
+    "category": "공공시설",
+    "amount": "47,545,000원",
+    "amountKrw": 47545000,
+    "amountBasis": "계약금액 · 부가세 포함",
+    "amountApproximate": false,
+    "amountOriginal": "47,545,000원",
+    "scope": "동래구 관내 가로등 보수(연간 단가계약)",
+    "contractDate": "2025.12.30",
+    "period": "2026.01.02 ~ 2026.12.31",
+    "contractPeriod": "2026.01.02 ~ 2026.12.31",
+    "sourceNote": "원본 계약서 확인"
+  },
+  {
+    "year": "2026",
+    "title": "음식점 UPS 전원공사",
+    "client": "음식점 · 민간 고객",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적 내역과 현장 사진으로 확인",
+    "scope": "UPS(무정전 전원장치) 설치에 맞춰 전원 케이블을 포설하고 전용 분전함·차단기·타이머와 조명을 설치",
+    "contractDate": "2026.05",
+    "sourceNote": "견적 내역 및 현장 사진 확인",
+    "recordType": "site",
+    "photo": {
+      "src": "/assets/reviews/site-ups-01-panel.webp",
+      "alt": "작업을 마친 음식점 분전반 내부. 주 차단기와 회로별 차단기가 정리돼 있다.",
+      "caption": "현장 사진"
+    }
+  },
+  {
+    "year": "2026",
+    "title": "서면 지하상가 무인환전기 전원공사",
+    "client": "무인환전기 운영사 · 민간 고객",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서와 현장 사진으로 확인",
+    "scope": "지하상가 무인환전기 전원 연결과 배선, 전용 계량기·누전차단기함 설치(야간 작업)",
+    "contractDate": "2026.06",
+    "sourceNote": "견적서 및 현장 사진 확인",
+    "recordType": "site",
+    "photo": {
+      "src": "/assets/reviews/site-seomyeon-01-meter-box.webp",
+      "alt": "전용 함 안에 설치한 단상 전력량계와 누전차단기.",
+      "caption": "현장 사진 · 계량기·누전차단기 설치"
+    },
+    "gallery": [
+      {
+        "src": "/assets/reviews/site-seomyeon-02-materials.webp",
+        "alt": "현장에 준비한 케이블과 계량기함 자재."
+      },
+      {
+        "src": "/assets/reviews/site-seomyeon-03-kiosk-outlet.webp",
+        "alt": "무인환전기 하부에 연결한 전원 콘센트와 케이블."
+      }
+    ]
+  },
+  {
+    "year": "2026",
+    "title": "음식점 POS 전원 이상 원인 정밀 점검",
+    "client": "음식점 · 민간 고객",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 점검 보고서와 현장 사진으로 확인",
+    "scope": "POS 화면 꺼짐 원인을 찾기 위해 분전반 전압·전류 측정과 회로 추적으로 매장 전기설비를 점검하고 결과 보고서 제출",
+    "contractDate": "2026.07.28",
+    "sourceNote": "전기점검 결과 보고서 및 현장 사진 확인",
+    "recordType": "site",
+    "photo": {
+      "src": "/assets/reviews/site-pos-01-clamp-main.webp",
+      "alt": "분전반 주 차단기 전선에 클램프 미터를 걸어 전류를 측정하는 모습.",
+      "caption": "현장 사진 · 전압·전류 측정"
+    },
+    "gallery": [
+      {
+        "src": "/assets/reviews/site-pos-02-panel.webp",
+        "alt": "점검한 매장 분전반 내부 전체 모습."
+      },
+      {
+        "src": "/assets/reviews/site-pos-03-clamp-neutral.webp",
+        "alt": "클램프 미터로 회로 전류를 측정하는 모습."
+      }
+    ]
+  },
+  {
+    "year": "2026",
+    "title": "구포시장 카페 계약전력 5kW 증설 및 회로분리 공사",
+    "client": "지역자활센터 운영 카페",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서·거래명세서로 확인",
+    "scope": "한전 계약전력 5kW 증설 신청, 차단기 교체와 회로 분리 배선, 한국전기안전공사 사용전점검(15kW) 적합 완료",
+    "contractDate": "2026.09.01",
+    "sourceNote": "거래명세서 및 사용전점검 확인증 확인",
+    "recordType": "site"
+  },
+  {
+    "year": "2026",
+    "title": "해운대 유치원 전용회로 분전반 신설 및 전기 점검",
+    "client": "유치원 · 민간 고객",
+    "category": "기타",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서·거래명세서로 확인",
+    "scope": "유치원 전기설비를 점검하고 전용회로 분전반을 새로 설치해 배선",
+    "contractDate": "2026.08.20",
+    "sourceNote": "견적서 및 거래명세서 확인",
+    "recordType": "site"
+  },
+  {
+    "year": "2026",
+    "title": "어린이집 콘센트 증설 공사",
+    "client": "어린이집 · 민간 고객",
+    "category": "기타",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서로 확인",
+    "scope": "케이블을 포설해 노출 콘센트를 증설",
+    "contractDate": "2026.09",
+    "sourceNote": "견적서 확인",
+    "recordType": "site"
+  },
+  {
+    "year": "2026",
+    "title": "재송동 맨션 분전함 교체 및 배선·콘센트 공사",
+    "client": "개인 고객",
+    "category": "주거시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서로 확인",
+    "scope": "6회로 분전함(누전차단기) 교체, 전선관·배선 신설, 매입 콘센트 8개 설치",
+    "contractDate": "2026.07",
+    "sourceNote": "견적서 확인",
+    "recordType": "site"
+  },
+  {
+    "year": "2026",
+    "title": "양정동 사업장 화장실·창고 전등 설치 공사",
+    "client": "사업장 · 민간 고객",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서로 확인",
+    "scope": "2층 화장실과 창고에 전등을 설치",
+    "contractDate": "2026.08",
+    "sourceNote": "견적서 확인",
+    "recordType": "site"
+  },
+  {
+    "year": "2026",
+    "title": "해운대 매장 접지 결선 및 방우형 콘센트 설치",
+    "client": "무인기 운영사 · 민간 고객",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서로 확인",
+    "scope": "소손된 콘센트의 원인(접지 미결선)을 확인하고 접지선 포함 3C 케이블을 포설해 결선, 방우형 콘센트 4개소 설치",
+    "contractDate": "2026.11.16",
+    "sourceNote": "견적서 확인",
+    "recordType": "site"
+  },
+  {
+    "year": "2026",
+    "title": "백화점 매장 간판조명 전원장치(SMPS) 점검·교체",
+    "client": "매장 · 민간 고객",
+    "category": "상업시설",
+    "amountText": "비공개",
+    "amountBasis": "소규모 공사 · 견적서로 확인",
+    "scope": "진열장 간판조명 점등 불량의 원인을 전원 계통 추적으로 진단하고 불량 SMPS를 교체",
+    "contractDate": "2026.11.20",
+    "sourceNote": "견적서 확인",
+    "recordType": "site"
   }
 ]
